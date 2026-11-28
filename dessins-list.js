@@ -242,6 +242,7 @@ window.dessinFiles = [
     "vgyu.png",
     "yhtgr.png",
     "yjthrg.png",
+    "ykjthrg.png",
     "ythrg.png",
     "ytrhegz.jpg"
 ];
