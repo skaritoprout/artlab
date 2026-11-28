@@ -237,6 +237,8 @@ window.dessinFiles = [
     "rtheztyrjh(eytyhregf.png",
     "Sans titre.png",
     "uiyèitu-ry(etz.jpg",
+    "uytrhzef.jpeg",
+    "uytrhzefd.jpeg",
     "vgyu.png",
     "yhtgr.png",
     "yjthrg.png",
