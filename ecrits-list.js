@@ -280,6 +280,7 @@ window.ecritsFiles = [
     "Pour moi mais aussi pour vous j'dois l'avouer - 38.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 39.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 40.pdf",
+    "Pour moi mais aussi pour vous j'dois l'avouer - 41.pdf",
     "Quelques abandons - Fils en slibard annonce à sa mère qu’il est viré de l’école.pdf",
     "Quelques abandons - Fou qui hurle demande clope et arrête.pdf",
     "Quelques abandons - j'suis parti.pdf",
