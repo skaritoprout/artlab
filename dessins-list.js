@@ -225,6 +225,7 @@ window.dessinFiles = [
     "20261104_225848.jpg",
     "20261104_225910.jpg",
     "20261104_225928.jpg",
+    "20261126_215557.jpg",
     "dtry.png",
     "egbrgezf.png",
     "hrtezf.jpg",
