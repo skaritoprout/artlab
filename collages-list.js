@@ -83,5 +83,6 @@ window.collageFiles = [
     "ytrheeee.png",
     "ytrhezfad.png",
     "yukjthr.png",
+    "yukktrhezf.png",
     "yuktrhezgfa.png"
 ];
