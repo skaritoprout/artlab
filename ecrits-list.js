@@ -303,6 +303,7 @@ window.ecritsFiles = [
     "Quelques images de nuit - il embrasse mal.pdf",
     "Quelques images de nuit - index.pdf",
     "Quelques images de nuit - lampadaire.pdf",
+    "Quelques images de nuit - masque.pdf",
     "Quelques images de nuit - nonchalance.pdf",
     "Quelques images de nuit - pull.pdf",
     "Quelques images de nuit - terreur.pdf",
