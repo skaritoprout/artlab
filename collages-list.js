@@ -21,6 +21,7 @@ window.collageFiles = [
     "gref.png",
     "gtf.png",
     "gtr.png",
+    "hjgfdszajkhgrtez.png",
     "hngfedzsq.png",
     "hytgre.png",
     "iièu-r(yetgsdfv.png",
