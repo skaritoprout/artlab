@@ -1,4 +1,5 @@
 window.collageFiles = [
+    "-ièu(threfdzsq.png",
     ";jhfgds.png",
     "ac.png",
     "bbbbbbbbbbbbbbb.png",
@@ -29,6 +30,7 @@ window.collageFiles = [
     "iuythrge.png",
     "j,hngbvfdc.png",
     "j,yuthrge.png",
+    "juythrgfdesq.png",
     "k;u,jythr.png",
     "kiuyrthefzdsq.png",
     "kiuyter.png",
@@ -55,7 +57,6 @@ window.collageFiles = [
     "trhe.png",
     "trheee.png",
     "tuyrjhe.png",
-    "tyhrzef.png",
     "tyreg.png",
     "tyrhe.png",
     "tyrhezfad.png",
@@ -83,6 +84,5 @@ window.collageFiles = [
     "ytrheeee.png",
     "ytrhezfad.png",
     "yukjthr.png",
-    "yukktrhezf.png",
     "yuktrhezgfa.png"
 ];
