@@ -28,6 +28,7 @@ window.collageFiles = [
     "iièu-r(yetgsdfv.png",
     "ikyujrthef.png",
     "iluyktrhezgfa.png",
+    "iukyjthrgfed.png",
     "iuyktrhezgfa.png",
     "iuythrge.png",
     "j,hngbvfdc.png",
