@@ -9,6 +9,7 @@ window.collageFiles = [
     "dfgbhnj,k.png",
     "è_-jrh(egr.png",
     "ehrio.png",
+    "erdtfyu_çi.png",
     "ertyguhij.png",
     "ertyuio.png",
     "fgdezdebfrge.png",
