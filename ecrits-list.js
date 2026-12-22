@@ -251,7 +251,6 @@ window.ecritsFiles = [
     "Pour moi mais aussi pour vous j'dois l'avouer - 8.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 9.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 10.pdf",
-    "Pour moi mais aussi pour vous j'dois l'avouer - 11.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 12.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 13.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 14.pdf",
