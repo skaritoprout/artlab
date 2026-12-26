@@ -240,8 +240,6 @@ window.ecritsFiles = [
     "20261104_125409.png",
     "20261104_125448.png",
     "1234567890.png",
-    "Bo pour tout le monde - 1.pdf",
-    "Bo pour tout le monde - 2.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 1.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 2.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 3.pdf",
