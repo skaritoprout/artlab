@@ -239,6 +239,7 @@ window.ecritsFiles = [
     "20261104_125341.png",
     "20261104_125409.png",
     "20261104_125448.png",
+    "1234567890.png",
     "Bo pour tout le monde - 1.pdf",
     "Bo pour tout le monde - 2.pdf",
     "Pour moi mais aussi pour vous j'dois l'avouer - 1.pdf",
@@ -341,6 +342,7 @@ window.ecritsFiles = [
     "Une captivité - j'veux le revoir.pdf",
     "Une captivité - jette un morceau de kebab sur Hiroshima.pdf",
     "Une captivité - kalash meu.pdf",
+    "Une captivité - l'acte pour le colosse.pdf",
     "Une captivité - le voir ça le rassure.pdf",
     "Une captivité - meu claque fenêtre.pdf",
     "Une captivité - meu nihiliste.pdf",
@@ -351,5 +353,5 @@ window.ecritsFiles = [
     "Une captivité - promener chien trop tôt.pdf",
     "Une captivité - respirer.pdf",
     "Une captivité - se débattre.pdf",
-    "WhatsApp Image 2026-09-27 at 12.43.17.png"
+    "Une captivité - tuer le mec au chien.pdf"
 ];
