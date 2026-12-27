@@ -36,6 +36,7 @@ window.collageFiles = [
     "iukyjthrgfed.png",
     "iuyktrhezgfa.png",
     "iuythrge.png",
+    "j,hgdfs.png",
     "j,hngbvfdc.png",
     "j,hngrfd.png",
     "j,yuthrge.png",
@@ -107,6 +108,7 @@ window.collageFiles = [
     "ythr.png",
     "ytrheeee.png",
     "ytrhezfad.png",
+    "ytrhgefzad.png",
     "yukjthr.png",
     "yuktrhezgfa.png",
     "yutrhe.png"
