@@ -355,5 +355,7 @@ window.ecritsFiles = [
     "Une captivité - promener chien trop tôt.pdf",
     "Une captivité - respirer.pdf",
     "Une captivité - se débattre.pdf",
-    "Une captivité - tuer le mec au chien.pdf"
+    "Une captivité - tuer le mec au chien.pdf",
+    "Une impatience - voilà j'vais dire c'que jveux dire.pdf",
+    "Une impatience - ya une heure ça aurait été cool.pdf"
 ];
