@@ -91,6 +91,7 @@ window.collageFiles = [
     "ukytrheza.png",
     "uyitrez.png",
     "uyjthrge.png",
+    "uyjthrgefz.png",
     "uyjtrez.png",
     "uyjtrhez.png",
     "uykjthrg'ef.png",
