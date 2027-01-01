@@ -361,6 +361,7 @@ window.ecritsFiles = [
     "Une impatience - à la perceuse.pdf",
     "Une impatience - émotions.pdf",
     "Une impatience - fenêtre.pdf",
+    "Une impatience - le dire.pdf",
     "Une impatience - les fausses raisons.pdf",
     "Une impatience - par pur abandon.pdf",
     "Une impatience - pluerer.pdf",
